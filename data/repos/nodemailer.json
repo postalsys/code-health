@@ -5221,16 +5221,33 @@
    "ccHigh": 83,
    "ccVeryHigh": 18,
    "parseErrors": 0
+  },
+  {
+   "ref": "v10.6.2",
+   "commit": "b2545e93bc869483766c30326d7fa949d7557728",
+   "date": "2026-11-30T09:31:25+02:00",
+   "files": 37,
+   "loc": 18805,
+   "sloc": 13679,
+   "functions": 822,
+   "mi": 49,
+   "lowMiShare": 0,
+   "ccMean": 4.21,
+   "ccP90": 11,
+   "ccMax": 46,
+   "ccHigh": 83,
+   "ccVeryHigh": 18,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "f2b13c5dfa8c0358a627fa16d2123506009b5778",
-  "date": "2026-11-20T11:48:22+02:00",
+  "commit": "72f99a00302fb271f5d7e361c6950dfe3db0ea76",
+  "date": "2026-11-30T13:18:19+02:00",
   "files": 37,
-  "loc": 18757,
-  "sloc": 13652,
-  "functions": 820,
+  "loc": 18805,
+  "sloc": 13679,
+  "functions": 822,
   "mi": 49,
   "lowMiShare": 0,
   "ccMean": 4.21,
@@ -5339,11 +5356,11 @@
   },
   {
    "file": "src/mime-node/index.ts",
-   "line": 1635,
+   "line": 1648,
    "name": "encodeHeaderValue",
-   "mi": 32.8,
+   "mi": 32.6,
    "cc": 29,
-   "sloc": 63
+   "sloc": 64
   },
   {
    "file": "src/sendmail-transport/index.ts",

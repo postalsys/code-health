@@ -2943,29 +2943,46 @@
    "ccHigh": 7,
    "ccVeryHigh": 3,
    "parseErrors": 0
+  },
+  {
+   "ref": "v3.15.1",
+   "commit": "a9b407926eef39d1fc00d7f4ecb88800e90a349c",
+   "date": "2026-11-30T09:39:10+02:00",
+   "files": 8,
+   "loc": 2282,
+   "sloc": 1655,
+   "functions": 132,
+   "mi": 49.4,
+   "lowMiShare": 0,
+   "ccMean": 3.73,
+   "ccP90": 7,
+   "ccMax": 44,
+   "ccHigh": 6,
+   "ccVeryHigh": 3,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "6608f9dd28c17d5db25fa8c41c4ba20616567408",
-  "date": "2026-11-20T11:36:38+02:00",
+  "commit": "5aec2c5774b551e901590039d881a0de7de21511",
+  "date": "2026-11-30T13:18:27+02:00",
   "files": 8,
-  "loc": 2320,
-  "sloc": 1692,
-  "functions": 131,
-  "mi": 48.8,
+  "loc": 2282,
+  "sloc": 1655,
+  "functions": 132,
+  "mi": 49.4,
   "lowMiShare": 0,
-  "ccMean": 3.92,
-  "ccP90": 8,
+  "ccMean": 3.73,
+  "ccP90": 7,
   "ccMax": 44,
-  "ccHigh": 7,
+  "ccHigh": 6,
   "ccVeryHigh": 3,
   "parseErrors": 0
  },
  "worst": [
   {
    "file": "src/mail-parser.ts",
-   "line": 1061,
+   "line": 1020,
    "name": "processChunk",
    "mi": 20.1,
    "cc": 44,
@@ -2973,7 +2990,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 563,
+   "line": 522,
    "name": "<anonymous>",
    "mi": 27.5,
    "cc": 37,
@@ -2981,7 +2998,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 921,
+   "line": 880,
    "name": "processNode",
    "mi": 32.1,
    "cc": 25,
@@ -2989,19 +3006,11 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 819,
+   "line": 778,
    "name": "createNode",
    "mi": 32.4,
    "cc": 20,
    "sloc": 73
-  },
-  {
-   "file": "src/mail-parser.ts",
-   "line": 146,
-   "name": "exceedsHtmlNestingDepth",
-   "mi": 37.8,
-   "cc": 16,
-   "sloc": 48
   },
   {
    "file": "src/simple-parser.ts",
@@ -3013,7 +3022,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 1462,
+   "line": 1421,
    "name": "textToHtml",
    "mi": 41.9,
    "cc": 7,
@@ -3029,7 +3038,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 365,
+   "line": 324,
    "name": "constructor",
    "mi": 42.3,
    "cc": 3,
@@ -3045,7 +3054,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 1418,
+   "line": 1377,
    "name": "findLinks",
    "mi": 47,
    "cc": 7,
@@ -3053,7 +3062,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 1314,
+   "line": 1273,
    "name": "updateImageLinks",
    "mi": 48.8,
    "cc": 4,
@@ -3061,7 +3070,7 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 561,
+   "line": 520,
    "name": "processHeaders",
    "mi": 49.4,
    "cc": 2,
@@ -3077,11 +3086,19 @@
   },
   {
    "file": "src/mail-parser.ts",
-   "line": 769,
+   "line": 728,
    "name": "parsePriority",
    "mi": 49.7,
    "cc": 9,
    "sloc": 23
+  },
+  {
+   "file": "src/mail-parser.ts",
+   "line": 876,
+   "name": "getTextContent",
+   "mi": 50,
+   "cc": 4,
+   "sloc": 22
   }
  ]
 }
