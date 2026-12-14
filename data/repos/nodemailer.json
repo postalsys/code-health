@@ -5272,26 +5272,85 @@
    "ccHigh": 84,
    "ccVeryHigh": 18,
    "parseErrors": 0
+  },
+  {
+   "ref": "v10.6.5",
+   "commit": "b42732ee8e88335d514161aeabca86c8789e86fc",
+   "date": "2026-12-08T21:56:28+02:00",
+   "files": 37,
+   "loc": 18888,
+   "sloc": 13722,
+   "functions": 827,
+   "mi": 49,
+   "lowMiShare": 0,
+   "ccMean": 4.21,
+   "ccP90": 11,
+   "ccMax": 46,
+   "ccHigh": 84,
+   "ccVeryHigh": 17,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v10.6.6",
+   "commit": "3b58ca545ef6fbeb01d049aaa6f6ccac52c56179",
+   "date": "2026-12-09T20:28:26+02:00",
+   "files": 37,
+   "loc": 18951,
+   "sloc": 13770,
+   "functions": 828,
+   "mi": 48.9,
+   "lowMiShare": 0,
+   "ccMean": 4.24,
+   "ccP90": 11,
+   "ccMax": 46,
+   "ccHigh": 85,
+   "ccVeryHigh": 18,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v10.6.7",
+   "commit": "e79e2b9801bc99cd5e875f4703b4381d920559b1",
+   "date": "2026-12-13T19:26:21+02:00",
+   "files": 37,
+   "loc": 19205,
+   "sloc": 13914,
+   "functions": 834,
+   "mi": 48.6,
+   "lowMiShare": 1.4,
+   "ccMean": 4.32,
+   "ccP90": 11,
+   "ccMax": 77,
+   "ccHigh": 87,
+   "ccVeryHigh": 18,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "5b2e8b47054ec6c29950ba4f566620193a9f5299",
-  "date": "2026-12-06T16:58:09+02:00",
+  "commit": "392639b188d0a1a61cca58226b67f766bffc8ea0",
+  "date": "2026-12-13T19:58:50+02:00",
   "files": 37,
-  "loc": 18872,
-  "sloc": 13716,
-  "functions": 827,
-  "mi": 49,
-  "lowMiShare": 0,
-  "ccMean": 4.21,
+  "loc": 19205,
+  "sloc": 13914,
+  "functions": 834,
+  "mi": 48.6,
+  "lowMiShare": 1.4,
+  "ccMean": 4.32,
   "ccP90": 11,
-  "ccMax": 46,
-  "ccHigh": 84,
+  "ccMax": 77,
+  "ccHigh": 87,
   "ccVeryHigh": 18,
   "parseErrors": 0
  },
  "worst": [
+  {
+   "file": "src/addressparser/index.ts",
+   "line": 919,
+   "name": "_collectAddressParts",
+   "mi": 15.5,
+   "cc": 77,
+   "sloc": 148
+  },
   {
    "file": "src/fetch/index.ts",
    "line": 144,
@@ -5302,15 +5361,23 @@
   },
   {
    "file": "src/addressparser/index.ts",
-   "line": 812,
-   "name": "_collectAddressParts",
-   "mi": 24.7,
-   "cc": 45,
-   "sloc": 99
+   "line": 1160,
+   "name": "_handleAddress",
+   "mi": 23,
+   "cc": 48,
+   "sloc": 104
+  },
+  {
+   "file": "src/addressparser/index.ts",
+   "line": 787,
+   "name": "_stripAddressComments",
+   "mi": 26.1,
+   "cc": 41,
+   "sloc": 96
   },
   {
    "file": "src/smtp-connection/index.ts",
-   "line": 2005,
+   "line": 2016,
    "name": "_setEnvelope",
    "mi": 26.1,
    "cc": 36,
@@ -5318,15 +5385,7 @@
   },
   {
    "file": "src/addressparser/index.ts",
-   "line": 975,
-   "name": "_handleAddress",
-   "mi": 27.1,
-   "cc": 37,
-   "sloc": 85
-  },
-  {
-   "file": "src/addressparser/index.ts",
-   "line": 1287,
+   "line": 1516,
    "name": "checkChar",
    "mi": 27.3,
    "cc": 46,
@@ -5334,7 +5393,7 @@
   },
   {
    "file": "src/smtp-connection/index.ts",
-   "line": 1116,
+   "line": 1121,
    "name": "login",
    "mi": 27.7,
    "cc": 29,
@@ -5355,14 +5414,6 @@
    "mi": 30.1,
    "cc": 20,
    "sloc": 90
-  },
-  {
-   "file": "src/addressparser/index.ts",
-   "line": 704,
-   "name": "_stripAddressComments",
-   "mi": 30.3,
-   "cc": 31,
-   "sloc": 77
   },
   {
    "file": "src/mime-node/index.ts",

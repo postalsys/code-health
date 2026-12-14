@@ -5119,23 +5119,108 @@
    "ccHigh": 65,
    "ccVeryHigh": 22,
    "parseErrors": 0
+  },
+  {
+   "ref": "v2.12.3",
+   "commit": "ecaae6d5b0eeafc91559c59c44bdc61aace39a01",
+   "date": "2026-12-13T12:16:53+02:00",
+   "files": 58,
+   "loc": 18056,
+   "sloc": 11769,
+   "functions": 685,
+   "mi": 42.8,
+   "lowMiShare": 16.5,
+   "ccMean": 5,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 66,
+   "ccVeryHigh": 22,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.12.4",
+   "commit": "99dbbf26d6d1fe7423b7a0c114015bcc6bf32bb2",
+   "date": "2026-12-13T18:11:01+02:00",
+   "files": 58,
+   "loc": 18083,
+   "sloc": 11779,
+   "functions": 687,
+   "mi": 42.8,
+   "lowMiShare": 16.4,
+   "ccMean": 4.99,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 66,
+   "ccVeryHigh": 22,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.13.0",
+   "commit": "83b3792b2d737f859bbd8e9baa0a9ac9793f0cb8",
+   "date": "2026-12-14T21:32:22+02:00",
+   "files": 59,
+   "loc": 18803,
+   "sloc": 12246,
+   "functions": 727,
+   "mi": 43.1,
+   "lowMiShare": 15.9,
+   "ccMean": 4.97,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 67,
+   "ccVeryHigh": 25,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.14.0",
+   "commit": "ef7a8208fb872698fcb187f37ba18545774e6451",
+   "date": "2026-12-14T22:02:36+02:00",
+   "files": 59,
+   "loc": 18834,
+   "sloc": 12266,
+   "functions": 729,
+   "mi": 43.2,
+   "lowMiShare": 15.8,
+   "ccMean": 4.97,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 67,
+   "ccVeryHigh": 24,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.15.0",
+   "commit": "4a9cfdc50c0f921a9936bf5e688d92613af71a7d",
+   "date": "2026-12-14T22:49:51+02:00",
+   "files": 59,
+   "loc": 18837,
+   "sloc": 12266,
+   "functions": 729,
+   "mi": 43.2,
+   "lowMiShare": 15.8,
+   "ccMean": 4.97,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 67,
+   "ccVeryHigh": 24,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "5eecdbb9857d71e8abda6aa109cb2da0969657fe",
-  "date": "2026-12-02T15:10:36+02:00",
-  "files": 58,
-  "loc": 18043,
-  "sloc": 11764,
-  "functions": 683,
-  "mi": 42.8,
-  "lowMiShare": 16.5,
-  "ccMean": 5.01,
+  "commit": "4a9cfdc50c0f921a9936bf5e688d92613af71a7d",
+  "date": "2026-12-14T22:49:51+02:00",
+  "files": 59,
+  "loc": 18837,
+  "sloc": 12266,
+  "functions": 729,
+  "mi": 43.2,
+  "lowMiShare": 15.8,
+  "ccMean": 4.97,
   "ccP90": 10,
   "ccMax": 128,
-  "ccHigh": 65,
-  "ccVeryHigh": 22,
+  "ccHigh": 67,
+  "ccVeryHigh": 24,
   "parseErrors": 0
  },
  "worst": [
@@ -5164,24 +5249,32 @@
    "sloc": 197
   },
   {
+   "file": "src/commands/fetch.ts",
+   "line": 49,
+   "name": "fetch",
+   "mi": 16.4,
+   "cc": 58,
+   "sloc": 162
+  },
+  {
    "file": "src/handler/imap-compiler.ts",
    "line": 133,
    "name": "walk",
-   "mi": 17,
-   "cc": 72,
+   "mi": 16.8,
+   "cc": 73,
    "sloc": 128
   },
   {
-   "file": "src/commands/fetch.ts",
-   "line": 37,
-   "name": "fetch",
-   "mi": 17.8,
+   "file": "src/tools.ts",
+   "line": 904,
+   "name": "formatMessageResponse",
+   "mi": 17.9,
    "cc": 54,
-   "sloc": 151
+   "sloc": 156
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 1659,
+   "line": 1683,
    "name": "handleResponse",
    "mi": 18,
    "cc": 58,
@@ -5189,31 +5282,23 @@
   },
   {
    "file": "src/download.ts",
-   "line": 197,
+   "line": 229,
    "name": "downloadMessage",
-   "mi": 18.3,
+   "mi": 18.5,
    "cc": 46,
-   "sloc": 162
-  },
-  {
-   "file": "src/tools.ts",
-   "line": 868,
-   "name": "formatMessageResponse",
-   "mi": 19.1,
-   "cc": 49,
-   "sloc": 152
+   "sloc": 159
   },
   {
    "file": "src/download.ts",
-   "line": 718,
+   "line": 747,
    "name": "downloadMessageParts",
-   "mi": 21.9,
+   "mi": 22.2,
    "cc": 40,
-   "sloc": 125
+   "sloc": 122
   },
   {
    "file": "src/tools.ts",
-   "line": 1400,
+   "line": 1444,
    "name": "walk",
    "mi": 22.4,
    "cc": 53,
@@ -5223,9 +5308,9 @@
    "file": "src/commands/append.ts",
    "line": 42,
    "name": "append",
-   "mi": 22.9,
-   "cc": 45,
-   "sloc": 110
+   "mi": 22.6,
+   "cc": 46,
+   "sloc": 111
   },
   {
    "file": "src/commands/select.ts",
@@ -5237,15 +5322,15 @@
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 878,
+   "line": 893,
    "name": "constructor",
-   "mi": 26.2,
-   "cc": 20,
-   "sloc": 109
+   "mi": 25.3,
+   "cc": 23,
+   "sloc": 113
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 4789,
+   "line": 5006,
    "name": "processLocks",
    "mi": 27,
    "cc": 27,
@@ -5253,11 +5338,11 @@
   },
   {
    "file": "src/commands/search.ts",
-   "line": 56,
+   "line": 117,
    "name": "search",
-   "mi": 27.5,
+   "mi": 27.7,
    "cc": 32,
-   "sloc": 90
+   "sloc": 89
   }
  ]
 }

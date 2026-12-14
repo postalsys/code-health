@@ -478,19 +478,53 @@
    "ccHigh": 56,
    "ccVeryHigh": 17,
    "parseErrors": 0
+  },
+  {
+   "ref": "v0.1.24",
+   "commit": "38e7b9eff659db0982f2e2d71e53058e34d2f8b6",
+   "date": "2026-12-09T19:48:25+02:00",
+   "files": 64,
+   "loc": 12842,
+   "sloc": 9916,
+   "functions": 628,
+   "mi": 41.6,
+   "lowMiShare": 11.5,
+   "ccMean": 4.45,
+   "ccP90": 10,
+   "ccMax": 205,
+   "ccHigh": 56,
+   "ccVeryHigh": 17,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v0.1.25",
+   "commit": "89e7516a66f83647a805a40aa8db60bba58abb15",
+   "date": "2026-12-13T19:50:14+02:00",
+   "files": 64,
+   "loc": 12989,
+   "sloc": 10046,
+   "functions": 631,
+   "mi": 41.6,
+   "lowMiShare": 11.4,
+   "ccMean": 4.48,
+   "ccP90": 10,
+   "ccMax": 205,
+   "ccHigh": 56,
+   "ccVeryHigh": 17,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "c4153f7022cbed297c222debd237806bc7fd6775",
-  "date": "2026-12-02T15:26:51+02:00",
+  "commit": "36c16c8bf80feba2a649b72ba4dfecb97fab5ef8",
+  "date": "2026-12-13T19:59:47+02:00",
   "files": 64,
-  "loc": 12842,
-  "sloc": 9916,
-  "functions": 628,
+  "loc": 12989,
+  "sloc": 10046,
+  "functions": 631,
   "mi": 41.6,
-  "lowMiShare": 11.5,
-  "ccMean": 4.45,
+  "lowMiShare": 11.4,
+  "ccMean": 4.48,
   "ccP90": 10,
   "ccMax": 205,
   "ccHigh": 56,
@@ -508,7 +542,7 @@
   },
   {
    "file": "src/segment/html-blocks.ts",
-   "line": 647,
+   "line": 799,
    "name": "segmentHtmlBlocks",
    "mi": 9.7,
    "cc": 65,
@@ -553,6 +587,14 @@
    "mi": 22.8,
    "cc": 37,
    "sloc": 125
+  },
+  {
+   "file": "src/segment/html-blocks.ts",
+   "line": 658,
+   "name": "scanMarkup",
+   "mi": 23.8,
+   "cc": 40,
+   "sloc": 114
   },
   {
    "file": "src/corpus/stats.ts",
@@ -609,14 +651,6 @@
    "mi": 27.9,
    "cc": 11,
    "sloc": 96
-  },
-  {
-   "file": "src/corpus/stats.ts",
-   "line": 275,
-   "name": "renderReport",
-   "mi": 28.4,
-   "cc": 2,
-   "sloc": 100
   }
  ]
 }

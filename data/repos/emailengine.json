@@ -7210,23 +7210,91 @@
    "ccHigh": 442,
    "ccVeryHigh": 100,
    "parseErrors": 0
+  },
+  {
+   "ref": "v2.93.0",
+   "commit": "76f206f0a6bc29df0b841c49df342c7dd5ebba33",
+   "date": "2026-12-08T21:20:56+02:00",
+   "files": 441,
+   "loc": 129417,
+   "sloc": 99213,
+   "functions": 7219,
+   "mi": 48.3,
+   "lowMiShare": 1.2,
+   "ccMean": 3.7,
+   "ccP90": 9,
+   "ccMax": 103,
+   "ccHigh": 490,
+   "ccVeryHigh": 114,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.94.0",
+   "commit": "d297ef75c42c3ec7856f8a2f2dfe87cb2172b495",
+   "date": "2026-12-09T22:20:36+02:00",
+   "files": 454,
+   "loc": 131669,
+   "sloc": 100750,
+   "functions": 7376,
+   "mi": 48.4,
+   "lowMiShare": 1.2,
+   "ccMean": 3.69,
+   "ccP90": 9,
+   "ccMax": 103,
+   "ccHigh": 497,
+   "ccVeryHigh": 116,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.95.0",
+   "commit": "ac3dc852e9c15d50566bd98ea85e06721004fc4d",
+   "date": "2026-12-10T22:35:05+02:00",
+   "files": 457,
+   "loc": 131790,
+   "sloc": 100832,
+   "functions": 7395,
+   "mi": 48.4,
+   "lowMiShare": 1.2,
+   "ccMean": 3.69,
+   "ccP90": 9,
+   "ccMax": 103,
+   "ccHigh": 498,
+   "ccVeryHigh": 116,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.96.0",
+   "commit": "ed6600e41e55a3d488b1cbeb23e64c63f6212ee6",
+   "date": "2026-12-13T22:07:34+02:00",
+   "files": 461,
+   "loc": 132724,
+   "sloc": 101503,
+   "functions": 7457,
+   "mi": 48.4,
+   "lowMiShare": 1.2,
+   "ccMean": 3.69,
+   "ccP90": 9,
+   "ccMax": 103,
+   "ccHigh": 503,
+   "ccVeryHigh": 117,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "1c7ee4502cb5ce32fb11405e3f545989eaab32db",
-  "date": "2026-12-07T16:41:08+02:00",
-  "files": 404,
-  "loc": 119398,
-  "sloc": 90558,
-  "functions": 6224,
-  "mi": 48,
-  "lowMiShare": 0.9,
-  "ccMean": 3.82,
+  "commit": "1f830fc78364c67e3c76e8a0e8a1e2458595a707",
+  "date": "2026-12-14T18:39:39+02:00",
+  "files": 461,
+  "loc": 132824,
+  "sloc": 101560,
+  "functions": 7463,
+  "mi": 48.4,
+  "lowMiShare": 1.2,
+  "ccMean": 3.69,
   "ccP90": 9,
   "ccMax": 103,
-  "ccHigh": 442,
-  "ccVeryHigh": 100,
+  "ccHigh": 502,
+  "ccVeryHigh": 117,
   "parseErrors": 0
  },
  "worst": [
@@ -7247,6 +7315,14 @@
    "sloc": 206
   },
   {
+   "file": "lib/api-routes/pim-routes.js",
+   "line": 189,
+   "name": "registerCalendarRoutes",
+   "mi": 15.3,
+   "cc": 1,
+   "sloc": 333
+  },
+  {
    "file": "lib/api-routes/submit-routes.js",
    "line": 113,
    "name": "buildSubmitMessagePayloadSchema",
@@ -7258,9 +7334,9 @@
    "file": "lib/metrics.js",
    "line": 15,
    "name": "createMetrics",
-   "mi": 20.8,
+   "mi": 20.3,
    "cc": 1,
-   "sloc": 228
+   "sloc": 237
   },
   {
    "file": "lib/imapproxy/imap-core/lib/handler/imap-compile-stream.js",
@@ -7272,11 +7348,11 @@
   },
   {
    "file": "lib/api-routes/account-routes.js",
-   "line": 1213,
+   "line": 1219,
    "name": "registerGetAccount",
    "mi": 21.1,
    "cc": 1,
-   "sloc": 197
+   "sloc": 198
   },
   {
    "file": "lib/imapproxy/imap-core/lib/indexer/indexer.js",
@@ -7295,12 +7371,28 @@
    "sloc": 130
   },
   {
-   "file": "lib/api-routes/account-routes.js",
-   "line": 1221,
+   "file": "lib/api-routes/pim-routes.js",
+   "line": 609,
+   "name": "registerContactRoutes",
+   "mi": 21.7,
+   "cc": 1,
+   "sloc": 214
+  },
+  {
+   "file": "lib/ui-routes/account-routes.js",
+   "line": 1241,
    "name": "handler",
-   "mi": 22.3,
+   "mi": 22.1,
+   "cc": 43,
+   "sloc": 119
+  },
+  {
+   "file": "lib/api-routes/account-routes.js",
+   "line": 1227,
+   "name": "handler",
+   "mi": 22.2,
    "cc": 44,
-   "sloc": 125
+   "sloc": 126
   },
   {
    "file": "lib/submit-processor.js",
@@ -7312,43 +7404,19 @@
   },
   {
    "file": "lib/email-client/outlook-client.js",
-   "line": 3860,
+   "line": 3886,
    "name": "ensureSubscriptionLocked",
    "mi": 22.7,
    "cc": 34,
    "sloc": 134
   },
   {
-   "file": "lib/ui-routes/account-routes.js",
-   "line": 1241,
-   "name": "handler",
-   "mi": 22.8,
-   "cc": 42,
-   "sloc": 115
-  },
-  {
-   "file": "server.js",
-   "line": 2050,
-   "name": "licenseCheckHandler",
-   "mi": 23.1,
-   "cc": 37,
-   "sloc": 117
-  },
-  {
    "file": "lib/oauth2-apps.js",
-   "line": 646,
+   "line": 660,
    "name": "migrateLegacyAppsLocked",
    "mi": 23.2,
    "cc": 31,
    "sloc": 126
-  },
-  {
-   "file": "lib/oauth/verify-app.js",
-   "line": 245,
-   "name": "verifyGmailService",
-   "mi": 23.9,
-   "cc": 34,
-   "sloc": 116
   }
  ]
 }
