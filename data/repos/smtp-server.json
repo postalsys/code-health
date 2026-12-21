@@ -2008,29 +2008,80 @@
    "ccHigh": 17,
    "ccVeryHigh": 6,
    "parseErrors": 0
+  },
+  {
+   "ref": "v3.22.0",
+   "commit": "b4fdf0b730eb52c04cc3d10ce44e52197141b088",
+   "date": "2026-12-16T20:52:07+02:00",
+   "files": 7,
+   "loc": 4708,
+   "sloc": 3384,
+   "functions": 221,
+   "mi": 47,
+   "lowMiShare": 0,
+   "ccMean": 4.15,
+   "ccP90": 8,
+   "ccMax": 43,
+   "ccHigh": 18,
+   "ccVeryHigh": 5,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v3.22.1",
+   "commit": "2bba51e68a7a480e4aaceee9f90d19904379a5c6",
+   "date": "2026-12-19T06:54:29+02:00",
+   "files": 7,
+   "loc": 4708,
+   "sloc": 3384,
+   "functions": 221,
+   "mi": 47,
+   "lowMiShare": 0,
+   "ccMean": 4.15,
+   "ccP90": 8,
+   "ccMax": 43,
+   "ccHigh": 18,
+   "ccVeryHigh": 5,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v3.23.0",
+   "commit": "0e6bafd861cfc673414a3b2b1c61f8a8afce0fbc",
+   "date": "2026-12-21T10:20:27+02:00",
+   "files": 7,
+   "loc": 4763,
+   "sloc": 3411,
+   "functions": 230,
+   "mi": 47.3,
+   "lowMiShare": 0,
+   "ccMean": 4.03,
+   "ccP90": 8,
+   "ccMax": 43,
+   "ccHigh": 17,
+   "ccVeryHigh": 5,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "58728a64483101fccbc25cc1a38911eddd0b0d9b",
-  "date": "2026-12-13T19:34:38+02:00",
+  "commit": "0e6bafd861cfc673414a3b2b1c61f8a8afce0fbc",
+  "date": "2026-12-21T10:20:27+02:00",
   "files": 7,
-  "loc": 4690,
-  "sloc": 3351,
-  "functions": 216,
-  "mi": 46.7,
+  "loc": 4763,
+  "sloc": 3411,
+  "functions": 230,
+  "mi": 47.3,
   "lowMiShare": 0,
-  "ccMean": 4.16,
+  "ccMean": 4.03,
   "ccP90": 8,
   "ccMax": 43,
   "ccHigh": 17,
-  "ccVeryHigh": 6,
+  "ccVeryHigh": 5,
   "parseErrors": 0
  },
  "worst": [
   {
    "file": "src/smtp-connection.ts",
-   "line": 1419,
+   "line": 1449,
    "name": "_parseAddressCommand",
    "mi": 23,
    "cc": 43,
@@ -2038,7 +2089,7 @@
   },
   {
    "file": "src/smtp-connection.ts",
-   "line": 1101,
+   "line": 1131,
    "name": "_onCommand",
    "mi": 24.1,
    "cc": 38,
@@ -2046,7 +2097,7 @@
   },
   {
    "file": "src/smtp-connection.ts",
-   "line": 1880,
+   "line": 1910,
    "name": "handler_XCLIENT",
    "mi": 27.4,
    "cc": 27,
@@ -2054,39 +2105,23 @@
   },
   {
    "file": "src/smtp-connection.ts",
-   "line": 2053,
+   "line": 2083,
    "name": "handler_XFORWARD",
    "mi": 27.6,
    "cc": 24,
    "sloc": 103
   },
   {
-   "file": "src/smtp-stream.ts",
-   "line": 258,
-   "name": "_feedDataStream",
-   "mi": 33,
-   "cc": 21,
-   "sloc": 66
-  },
-  {
    "file": "src/smtp-connection.ts",
-   "line": 2232,
+   "line": 2262,
    "name": "_validateMailParams",
    "mi": 34.5,
    "cc": 19,
    "sloc": 67
   },
   {
-   "file": "src/smtp-connection.ts",
-   "line": 2508,
-   "name": "close",
-   "mi": 34.9,
-   "cc": 19,
-   "sloc": 57
-  },
-  {
    "file": "src/smtp-server.ts",
-   "line": 657,
+   "line": 662,
    "name": "socketReader",
    "mi": 35.2,
    "cc": 15,
@@ -2094,23 +2129,31 @@
   },
   {
    "file": "src/smtp-connection.ts",
-   "line": 2396,
+   "line": 2426,
    "name": "handler_RCPT",
    "mi": 36.2,
    "cc": 21,
    "sloc": 50
   },
   {
-   "file": "src/smtp-connection.ts",
-   "line": 500,
-   "name": "constructor",
-   "mi": 38.1,
+   "file": "src/smtp-stream.ts",
+   "line": 277,
+   "name": "_feedDataStream",
+   "mi": 36.9,
    "cc": 15,
-   "sloc": 44
+   "sloc": 52
   },
   {
    "file": "src/smtp-connection.ts",
-   "line": 1726,
+   "line": 504,
+   "name": "constructor",
+   "mi": 37.3,
+   "cc": 15,
+   "sloc": 47
+  },
+  {
+   "file": "src/smtp-connection.ts",
+   "line": 1756,
    "name": "handler_EHLO",
    "mi": 38.5,
    "cc": 19,
@@ -2123,6 +2166,14 @@
    "mi": 38.9,
    "cc": 4,
    "sloc": 60
+  },
+  {
+   "file": "src/smtp-connection.ts",
+   "line": 796,
+   "name": "send",
+   "mi": 39.4,
+   "cc": 13,
+   "sloc": 45
   },
   {
    "file": "src/sasl.ts",

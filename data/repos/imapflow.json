@@ -5204,14 +5204,31 @@
    "ccHigh": 67,
    "ccVeryHigh": 24,
    "parseErrors": 0
+  },
+  {
+   "ref": "v2.15.1",
+   "commit": "40efdc233f993881aaff3f54c21d6680fd06bc0a",
+   "date": "2026-12-19T07:14:10+02:00",
+   "files": 59,
+   "loc": 18845,
+   "sloc": 12266,
+   "functions": 729,
+   "mi": 43.2,
+   "lowMiShare": 15.8,
+   "ccMean": 4.97,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 67,
+   "ccVeryHigh": 24,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "4a9cfdc50c0f921a9936bf5e688d92613af71a7d",
-  "date": "2026-12-14T22:49:51+02:00",
+  "commit": "822cd9b855b21a287f203bb8657c5abf9c02726d",
+  "date": "2026-12-21T09:53:13+02:00",
   "files": 59,
-  "loc": 18837,
+  "loc": 18845,
   "sloc": 12266,
   "functions": 729,
   "mi": 43.2,
@@ -5330,7 +5347,7 @@
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 5006,
+   "line": 5011,
    "name": "processLocks",
    "mi": 27,
    "cc": 27,

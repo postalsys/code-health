@@ -512,33 +512,67 @@
    "ccHigh": 56,
    "ccVeryHigh": 17,
    "parseErrors": 0
+  },
+  {
+   "ref": "v0.1.26",
+   "commit": "e276dc94b972c715b1fff70c58dd0c8be88c3ac3",
+   "date": "2026-12-17T22:22:29+02:00",
+   "files": 64,
+   "loc": 13096,
+   "sloc": 10119,
+   "functions": 635,
+   "mi": 41.5,
+   "lowMiShare": 11.3,
+   "ccMean": 4.51,
+   "ccP90": 10,
+   "ccMax": 205,
+   "ccHigh": 57,
+   "ccVeryHigh": 17,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v0.1.27",
+   "commit": "ed0a5e53be447213e7c158fc038e61a084da0d95",
+   "date": "2026-12-19T07:10:50+02:00",
+   "files": 64,
+   "loc": 13096,
+   "sloc": 10119,
+   "functions": 635,
+   "mi": 41.5,
+   "lowMiShare": 11.3,
+   "ccMean": 4.51,
+   "ccP90": 10,
+   "ccMax": 205,
+   "ccHigh": 57,
+   "ccVeryHigh": 17,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "36c16c8bf80feba2a649b72ba4dfecb97fab5ef8",
-  "date": "2026-12-13T19:59:47+02:00",
+  "commit": "0b45e78524d0e696603aba9d08514c1071a90e6f",
+  "date": "2026-12-21T10:28:11+02:00",
   "files": 64,
-  "loc": 12989,
-  "sloc": 10046,
-  "functions": 631,
-  "mi": 41.6,
-  "lowMiShare": 11.4,
-  "ccMean": 4.48,
+  "loc": 13096,
+  "sloc": 10119,
+  "functions": 635,
+  "mi": 41.5,
+  "lowMiShare": 11.3,
+  "ccMean": 4.51,
   "ccP90": 10,
   "ccMax": 205,
-  "ccHigh": 56,
+  "ccHigh": 57,
   "ccVeryHigh": 17,
   "parseErrors": 0
  },
  "worst": [
   {
    "file": "src/classify/rules.ts",
-   "line": 163,
+   "line": 234,
    "name": "classifyBlocks",
    "mi": 0,
    "cc": 205,
-   "sloc": 463
+   "sloc": 464
   },
   {
    "file": "src/segment/html-blocks.ts",
@@ -557,6 +591,14 @@
    "sloc": 185
   },
   {
+   "file": "src/segment/text-blocks.ts",
+   "line": 138,
+   "name": "segmentTextBlocks",
+   "mi": 20.9,
+   "cc": 39,
+   "sloc": 138
+  },
+  {
    "file": "src/cli/evaluate.ts",
    "line": 95,
    "name": "evaluateCommand",
@@ -571,14 +613,6 @@
    "mi": 21.9,
    "cc": 29,
    "sloc": 136
-  },
-  {
-   "file": "src/segment/text-blocks.ts",
-   "line": 109,
-   "name": "segmentTextBlocks",
-   "mi": 22.1,
-   "cc": 37,
-   "sloc": 128
   },
   {
    "file": "src/corpus/scanner.ts",

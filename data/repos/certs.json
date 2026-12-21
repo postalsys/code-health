@@ -767,12 +767,29 @@
    "ccHigh": 8,
    "ccVeryHigh": 0,
    "parseErrors": 0
+  },
+  {
+   "ref": "v3.0.6",
+   "commit": "86390e7e07de76c255804f9eb5f4aac8d85ae4f9",
+   "date": "2026-12-19T06:53:20+02:00",
+   "files": 10,
+   "loc": 2832,
+   "sloc": 2031,
+   "functions": 158,
+   "mi": 50.8,
+   "lowMiShare": 0,
+   "ccMean": 3.72,
+   "ccP90": 9,
+   "ccMax": 19,
+   "ccHigh": 8,
+   "ccVeryHigh": 0,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "922d439540447ab096b3e199a4f69e22c70018d6",
-  "date": "2026-12-13T19:32:19+02:00",
+  "commit": "f78a5474b245be08ab411126128d8d44da4b287c",
+  "date": "2026-12-21T09:49:38+02:00",
   "files": 10,
   "loc": 2832,
   "sloc": 2031,

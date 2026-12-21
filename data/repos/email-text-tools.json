@@ -1413,22 +1413,73 @@
    "ccHigh": 6,
    "ccVeryHigh": 0,
    "parseErrors": 0
+  },
+  {
+   "ref": "v3.2.0",
+   "commit": "7cefec7bfad6d4c8c801ffacb4b5cb338ef55146",
+   "date": "2026-12-17T22:50:19+02:00",
+   "files": 20,
+   "loc": 2785,
+   "sloc": 2258,
+   "functions": 158,
+   "mi": 53.7,
+   "lowMiShare": 0,
+   "ccMean": 3.99,
+   "ccP90": 9,
+   "ccMax": 20,
+   "ccHigh": 10,
+   "ccVeryHigh": 0,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v3.2.1",
+   "commit": "b4dc16d80090548951419c4e4892d1492b6a66c7",
+   "date": "2026-12-19T07:20:52+02:00",
+   "files": 20,
+   "loc": 2785,
+   "sloc": 2258,
+   "functions": 158,
+   "mi": 53.7,
+   "lowMiShare": 0,
+   "ccMean": 3.99,
+   "ccP90": 9,
+   "ccMax": 20,
+   "ccHigh": 10,
+   "ccVeryHigh": 0,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v3.2.2",
+   "commit": "7ccccab538ceb8a131121db244902a41a25c90bf",
+   "date": "2026-12-21T09:54:51+02:00",
+   "files": 20,
+   "loc": 2785,
+   "sloc": 2258,
+   "functions": 158,
+   "mi": 53.7,
+   "lowMiShare": 0,
+   "ccMean": 3.99,
+   "ccP90": 9,
+   "ccMax": 20,
+   "ccHigh": 10,
+   "ccVeryHigh": 0,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "37070ac5b0554ad9071dd31a9db18aea728c14fd",
-  "date": "2026-12-13T19:56:46+02:00",
-  "files": 19,
-  "loc": 2108,
-  "sloc": 1698,
-  "functions": 101,
-  "mi": 53.1,
+  "commit": "7ccccab538ceb8a131121db244902a41a25c90bf",
+  "date": "2026-12-21T09:54:51+02:00",
+  "files": 20,
+  "loc": 2785,
+  "sloc": 2258,
+  "functions": 158,
+  "mi": 53.7,
   "lowMiShare": 0,
-  "ccMean": 4.1,
+  "ccMean": 3.99,
   "ccP90": 9,
   "ccMax": 20,
-  "ccHigh": 6,
+  "ccHigh": 10,
   "ccVeryHigh": 0,
   "parseErrors": 0
  },
@@ -1456,6 +1507,14 @@
    "mi": 40.4,
    "cc": 13,
    "sloc": 41
+  },
+  {
+   "file": "src/lib/html-to-markdown.ts",
+   "line": 429,
+   "name": "inline",
+   "mi": 41.7,
+   "cc": 20,
+   "sloc": 36
   },
   {
    "file": "src/lib/mime-html.ts",
@@ -1490,6 +1549,14 @@
    "sloc": 30
   },
   {
+   "file": "src/lib/html-to-markdown.ts",
+   "line": 588,
+   "name": "listItems",
+   "mi": 44.8,
+   "cc": 10,
+   "sloc": 28
+  },
+  {
    "file": "src/lib/text-to-html.ts",
    "line": 121,
    "name": "linkifyAndHtmlEscape",
@@ -1506,52 +1573,36 @@
    "sloc": 30
   },
   {
+   "file": "src/lib/html-to-markdown.ts",
+   "line": 499,
+   "name": "blocks",
+   "mi": 45.5,
+   "cc": 11,
+   "sloc": 28
+  },
+  {
+   "file": "src/lib/html-to-markdown.ts",
+   "line": 541,
+   "name": "block",
+   "mi": 45.5,
+   "cc": 11,
+   "sloc": 26
+  },
+  {
+   "file": "src/lib/html-to-markdown.ts",
+   "line": 285,
+   "name": "style",
+   "mi": 45.9,
+   "cc": 6,
+   "sloc": 29
+  },
+  {
    "file": "src/lib/text-to-html.ts",
    "line": 169,
    "name": "textLinesToHtml",
    "mi": 47.1,
    "cc": 9,
    "sloc": 25
-  },
-  {
-   "file": "src/lib/mime-html.ts",
-   "line": 277,
-   "name": "hasNotWithPseudo",
-   "mi": 47.2,
-   "cc": 9,
-   "sloc": 27
-  },
-  {
-   "file": "src/lib/inline-header.ts",
-   "line": 105,
-   "name": "forwardLines",
-   "mi": 47.4,
-   "cc": 9,
-   "sloc": 24
-  },
-  {
-   "file": "src/lib/mime-html.ts",
-   "line": 238,
-   "name": "countSelectors",
-   "mi": 48,
-   "cc": 10,
-   "sloc": 25
-  },
-  {
-   "file": "src/lib/text-to-html.ts",
-   "line": 78,
-   "name": "walkNode",
-   "mi": 48.2,
-   "cc": 7,
-   "sloc": 23
-  },
-  {
-   "file": "src/lib/date-parts.ts",
-   "line": 79,
-   "name": "<anonymous>",
-   "mi": 48.7,
-   "cc": 13,
-   "sloc": 21
   }
  ]
 }
