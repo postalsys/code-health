@@ -5221,23 +5221,40 @@
    "ccHigh": 67,
    "ccVeryHigh": 24,
    "parseErrors": 0
+  },
+  {
+   "ref": "v2.15.2",
+   "commit": "bcae1a3e512de66fb7d793d8a125af1259621ff2",
+   "date": "2026-12-23T22:13:28+02:00",
+   "files": 59,
+   "loc": 19013,
+   "sloc": 12362,
+   "functions": 733,
+   "mi": 43.2,
+   "lowMiShare": 15.7,
+   "ccMean": 4.99,
+   "ccP90": 10,
+   "ccMax": 128,
+   "ccHigh": 67,
+   "ccVeryHigh": 25,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "822cd9b855b21a287f203bb8657c5abf9c02726d",
-  "date": "2026-12-21T09:53:13+02:00",
+  "commit": "ce5bf4f38fed0b076ac328c15b8bc3bfd6017b02",
+  "date": "2026-12-28T13:19:00+02:00",
   "files": 59,
-  "loc": 18845,
-  "sloc": 12266,
-  "functions": 729,
+  "loc": 19013,
+  "sloc": 12362,
+  "functions": 733,
   "mi": 43.2,
-  "lowMiShare": 15.8,
-  "ccMean": 4.97,
+  "lowMiShare": 15.7,
+  "ccMean": 4.99,
   "ccP90": 10,
   "ccMax": 128,
   "ccHigh": 67,
-  "ccVeryHigh": 24,
+  "ccVeryHigh": 25,
   "parseErrors": 0
  },
  "worst": [
@@ -5267,11 +5284,11 @@
   },
   {
    "file": "src/commands/fetch.ts",
-   "line": 49,
+   "line": 63,
    "name": "fetch",
-   "mi": 16.4,
+   "mi": 16.3,
    "cc": 58,
-   "sloc": 162
+   "sloc": 163
   },
   {
    "file": "src/handler/imap-compiler.ts",
@@ -5291,7 +5308,7 @@
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 1683,
+   "line": 1693,
    "name": "handleResponse",
    "mi": 18,
    "cc": 58,
@@ -5339,15 +5356,15 @@
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 893,
+   "line": 902,
    "name": "constructor",
-   "mi": 25.3,
+   "mi": 25.2,
    "cc": 23,
-   "sloc": 113
+   "sloc": 114
   },
   {
    "file": "src/imap-flow.ts",
-   "line": 5011,
+   "line": 5036,
    "name": "processLocks",
    "mi": 27,
    "cc": 27,
@@ -5355,11 +5372,11 @@
   },
   {
    "file": "src/commands/search.ts",
-   "line": 117,
+   "line": 123,
    "name": "search",
-   "mi": 27.7,
-   "cc": 32,
-   "sloc": 89
+   "mi": 27.3,
+   "cc": 33,
+   "sloc": 91
   }
  ]
 }

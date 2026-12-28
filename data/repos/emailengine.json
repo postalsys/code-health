@@ -7329,23 +7329,57 @@
    "ccHigh": 505,
    "ccVeryHigh": 116,
    "parseErrors": 0
+  },
+  {
+   "ref": "v2.99.0",
+   "commit": "b80512996524cb3a0e46ce6c1414ae31470b98cb",
+   "date": "2026-12-26T16:47:15+02:00",
+   "files": 471,
+   "loc": 135422,
+   "sloc": 103459,
+   "functions": 7607,
+   "mi": 48.3,
+   "lowMiShare": 1.8,
+   "ccMean": 3.68,
+   "ccP90": 8,
+   "ccMax": 103,
+   "ccHigh": 502,
+   "ccVeryHigh": 115,
+   "parseErrors": 0
+  },
+  {
+   "ref": "v2.99.1",
+   "commit": "d0d762eb57523c6e498d4c5d5898776d6013b70a",
+   "date": "2026-12-28T15:05:38+02:00",
+   "files": 473,
+   "loc": 135692,
+   "sloc": 103639,
+   "functions": 7622,
+   "mi": 48.3,
+   "lowMiShare": 1.8,
+   "ccMean": 3.67,
+   "ccP90": 8,
+   "ccMax": 103,
+   "ccHigh": 504,
+   "ccVeryHigh": 115,
+   "parseErrors": 0
   }
  ],
  "head": {
   "ref": "HEAD",
-  "commit": "761106a78ab87574f80882691f0fd88455516512",
-  "date": "2026-12-21T11:49:19+02:00",
-  "files": 463,
-  "loc": 133702,
-  "sloc": 102042,
-  "functions": 7522,
-  "mi": 48.4,
-  "lowMiShare": 1.2,
-  "ccMean": 3.69,
-  "ccP90": 9,
+  "commit": "d0d762eb57523c6e498d4c5d5898776d6013b70a",
+  "date": "2026-12-28T15:05:38+02:00",
+  "files": 473,
+  "loc": 135692,
+  "sloc": 103639,
+  "functions": 7622,
+  "mi": 48.3,
+  "lowMiShare": 1.8,
+  "ccMean": 3.67,
+  "ccP90": 8,
   "ccMax": 103,
-  "ccHigh": 505,
-  "ccVeryHigh": 116,
+  "ccHigh": 504,
+  "ccVeryHigh": 115,
   "parseErrors": 0
  },
  "worst": [
@@ -7356,6 +7390,14 @@
    "mi": 1,
    "cc": 103,
    "sloc": 326
+  },
+  {
+   "file": "lib/app-password-providers.js",
+   "line": 40,
+   "name": "getAppPasswords",
+   "mi": 10.9,
+   "cc": 1,
+   "sloc": 559
   },
   {
    "file": "lib/imapproxy/imap-core/lib/commands/fetch.js",
@@ -7390,20 +7432,20 @@
    "sloc": 237
   },
   {
+   "file": "lib/api-routes/account-routes.js",
+   "line": 1230,
+   "name": "registerGetAccount",
+   "mi": 20.8,
+   "cc": 1,
+   "sloc": 203
+  },
+  {
    "file": "lib/imapproxy/imap-core/lib/handler/imap-compile-stream.js",
    "line": 78,
    "name": "walk",
    "mi": 21,
    "cc": 57,
    "sloc": 116
-  },
-  {
-   "file": "lib/api-routes/account-routes.js",
-   "line": 1219,
-   "name": "registerGetAccount",
-   "mi": 21.1,
-   "cc": 1,
-   "sloc": 198
   },
   {
    "file": "lib/imapproxy/imap-core/lib/indexer/indexer.js",
@@ -7430,20 +7472,20 @@
    "sloc": 214
   },
   {
+   "file": "lib/api-routes/account-routes.js",
+   "line": 1238,
+   "name": "handler",
+   "mi": 21.8,
+   "cc": 46,
+   "sloc": 127
+  },
+  {
    "file": "lib/ui-routes/account-routes.js",
-   "line": 1241,
+   "line": 1252,
    "name": "handler",
    "mi": 22.1,
    "cc": 43,
    "sloc": 119
-  },
-  {
-   "file": "lib/api-routes/account-routes.js",
-   "line": 1227,
-   "name": "handler",
-   "mi": 22.2,
-   "cc": 44,
-   "sloc": 126
   },
   {
    "file": "lib/submit-processor.js",
@@ -7455,19 +7497,11 @@
   },
   {
    "file": "lib/email-client/outlook-client.js",
-   "line": 3883,
+   "line": 3872,
    "name": "ensureSubscriptionLocked",
    "mi": 22.7,
    "cc": 34,
    "sloc": 134
-  },
-  {
-   "file": "lib/oauth2-apps.js",
-   "line": 661,
-   "name": "migrateLegacyAppsLocked",
-   "mi": 23.2,
-   "cc": 31,
-   "sloc": 126
   }
  ]
 }
